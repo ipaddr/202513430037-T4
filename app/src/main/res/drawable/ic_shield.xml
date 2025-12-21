@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+
+    <!-- Latar lingkaran -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M128,0a128,128 0,1 1,0 256a128,128 0,1 1,0 -256z"/>
+
+    <!-- Ikon tameng -->
+    <path
+        android:fillColor="#1E50D4"
+        android:pathData="M125,32c-2,0 -4,0.5 -6,1.5l-56,24c-4,2 -6,5 -6,9v36c0,48 32,94 66,112 4,2 8,2 12,0 34,-18 66,-64 66,-112v-36c0,-4 -2,-7 -6,-9l-56,-24c-2,-1 -4,-1.5 -6,-1.5zM128,48l52,22v32c0,42 -28,82 -52,96 -24,-14 -52,-54 -52,-96v-32l52,-22z"/>
+
+    <!-- Centang -->
+    <path
+        android:fillColor="#1E50D4"
+        android:pathData="M121,138l-17,-17l-12,12l29,29l51,-51l-12,-12z"/>
+</vector>

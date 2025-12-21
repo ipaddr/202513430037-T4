@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="end"
+    android:paddingHorizontal="12dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="6dp"
+    android:orientation="vertical">
+
+    <!-- Bubble chat -->
+    <TextView
+        android:id="@+id/tvPesanUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:background="@drawable/bg_chat_user"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:maxWidth="260dp" />
+
+    <!-- Jam -->
+    <TextView
+        android:id="@+id/tvJamUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="12:30"
+        android:textSize="11sp"
+        android:textColor="#A0A0A0"
+        android:layout_marginTop="4dp"
+        android:layout_gravity="end"/>
+</LinearLayout>

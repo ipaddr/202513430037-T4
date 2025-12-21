@@ -1,0 +1,93 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_item_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- NAMA BARANG -->
+        <TextView
+            android:id="@+id/tvNamaBarang"
+            android:text="Nama Barang"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#1A1F36"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- KATEGORI -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_category" />
+
+            <TextView
+                android:id="@+id/tvKategori"
+                android:layout_marginStart="6dp"
+                android:text="Kategori"
+                android:textColor="#6B7280"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- LOKASI -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_location" />
+
+            <TextView
+                android:id="@+id/tvLokasi"
+                android:layout_marginStart="6dp"
+                android:text="Lokasi Terakhir"
+                android:textColor="#6B7280"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- DETAIL -->
+        <TextView
+            android:id="@+id/tvDetail"
+            android:layout_marginTop="4dp"
+            android:text="Detail barang"
+            android:textColor="#2563EB"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- BUTTON -->
+        <Button
+            android:id="@+id/btnHubungiAdmin"
+            android:text="Hubungi Admin"
+            android:textAllCaps="false"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2563EB"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

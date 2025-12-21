@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593180297608",
+    "project_id": "lostandfound-ba4db",
+    "storage_bucket": "lostandfound-ba4db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593180297608:android:3ea10319ebed50a4db123d",
+        "android_client_info": {
+          "package_name": "com.fajri.lostandfoundapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7rh9X6g9QzFhQryc7c5jhYx-DrkkSEqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

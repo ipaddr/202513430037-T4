@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- SCROLL KONTEN -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Laporkan Kejadian"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:textSize="20sp"
+                android:paddingBottom="12dp" />
+
+            <!-- Nama Barang -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Barang *"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/edtNamaBarang"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_edittext"
+                android:padding="12dp"
+                android:hint="Masukkan nama barang..." />
+
+            <!-- Jenis Kejadian -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jenis Kejadian *"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerJenis"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_spinner"
+                android:padding="12dp" />
+
+            <!-- Deskripsi -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Deskripsi Kejadian *"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/edtDeskripsi"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:gravity="top"
+                android:background="@drawable/bg_edittext"
+                android:hint="Jelaskan detail kejadian yang terjadi..."
+                android:padding="12dp"
+                android:inputType="textMultiLine"/>
+
+            <!-- Upload Foto -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upload Foto (Opsional)"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingTop="16dp"/>
+
+            <LinearLayout
+                android:id="@+id/uploadFoto"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:background="@drawable/bg_upload"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/imgFoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"
+                    android:layout_marginTop="8dp"/>
+
+                <ImageView
+                    android:id="@+id/icCamera"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_camera_grey"/>
+
+                <TextView
+                    android:id="@+id/tvTapFoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap untuk mengambil foto"
+                    android:textColor="#64748B"
+                    android:paddingTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Lokasi -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lokasi Terakhir *"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/edtLokasi"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_edittext"
+                android:padding="12dp"
+                android:hint="Masukkan lokasi terakhir..." />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- TOMBOL KIRIM DILUAR SCROLLVIEW -->
+    <Button
+        android:id="@+id/btnKirim"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Kirim Laporan"
+        android:backgroundTint="#DC2626"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:drawableLeft="@drawable/ic_send"
+        android:drawablePadding="8dp"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

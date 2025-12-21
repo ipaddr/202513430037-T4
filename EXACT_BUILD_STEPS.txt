@@ -1,0 +1,167 @@
+# ✅ EXACT STEPS TO BUILD - READ THIS CAREFULLY!
+
+## MASALAH: Path dengan spasi "Lost & Found" menyebabkan issue
+
+---
+
+## SOLUSI: Ada 3 cara untuk build. PILIH SALAH SATU:
+
+---
+
+## CARA 1: Menggunakan Android Studio (PALING MUDAH) ⭐
+
+1. **Buka Android Studio**
+
+2. **Click: File → Open**
+
+3. **Navigate ke:** `D:\SEMESTER 5\Lost&Found\Lost&Found`
+
+4. **Click OK**
+
+5. **Tunggu Gradle sync selesai** (mungkin 1-2 menit)
+
+6. **Click: Build → Clean Project**
+
+7. **Tunggu sampai selesai**
+
+8. **Click: Build → Build Project (or Build → Build Bundle(s)/APK(s) → Build APK)**
+
+9. **Done!** Tunggu sampai BUILD SUCCESSFUL
+
+---
+
+## CARA 2: Menggunakan Windows Command Prompt (BAGUS)
+
+1. **Buka Windows Command Prompt:**
+   - Tekan Windows Key + R
+   - Type: `cmd`
+   - Press Enter
+
+2. **Copy-paste command ini satu per satu:**
+
+```cmd
+cd /d "D:\SEMESTER 5\Lost&Found\Lost&Found"
+```
+
+3. **Kemudian paste:**
+
+```cmd
+gradlew.bat clean build
+```
+
+4. **Tunggu sampai BUILD SUCCESSFUL**
+
+---
+
+## CARA 3: Menggunakan PowerShell (JUGA BAGUS)
+
+1. **Buka PowerShell sebagai Administrator:**
+   - Right-click Start Menu
+   - Click: Windows PowerShell (Admin)
+
+2. **Run command ini:**
+
+```powershell
+Set-Location "D:\SEMESTER 5\Lost&Found\Lost&Found"
+```
+
+3. **Kemudian run:**
+
+```powershell
+.\gradlew.bat clean build
+```
+
+4. **Tunggu sampai BUILD SUCCESSFUL**
+
+---
+
+## CARA 4: Menggunakan Batch File
+
+1. **Navigate ke folder:**
+   ```
+   D:\SEMESTER 5\Lost&Found\Lost&Found
+   ```
+
+2. **Double-click:**
+   ```
+   compile.bat
+   ```
+
+3. **Tunggu sampai BUILD SUCCESSFUL**
+
+---
+
+## PALING PENTING - JIKA BUILD MASIH FAIL:
+
+### Coba ini di Command Prompt:
+
+```cmd
+cd /d "D:\SEMESTER 5\Lost&Found\Lost&Found"
+gradlew.bat clean
+gradlew.bat build
+```
+
+Jika masih error, coba:
+
+```cmd
+cd /d "D:\SEMESTER 5\Lost&Found\Lost&Found"
+gradlew.bat --stop
+gradlew.bat clean build
+```
+
+---
+
+## EXPECTED OUTPUT SAAT BERHASIL:
+
+```
+BUILD SUCCESSFUL in 2m 15s
+2 actionable tasks: 2 executed
+```
+
+---
+
+## JIKA MASIH GAGAL:
+
+Berarti ada error di code. Error message akan keluar.
+
+**Lakukan ini:**
+1. Copy seluruh error message
+2. Cari di TROUBLESHOOTING.md
+3. Atau baca error dengan seksama
+
+Common errors:
+- "Cannot resolve symbol" → Import error
+- "Resource not found" → Layout ID error
+- "Unresolved reference" → Class tidak ditemukan
+
+---
+
+## VERIFIKASI SEBELUM BUILD:
+
+- ✅ Java SDK installed? (Check: `java -version` in CMD)
+- ✅ Android SDK installed? (Should be at `C:\Users\hanna\AppData\Local\Android\Sdk`)
+- ✅ Internet connection ON? (Gradle perlu download dependencies)
+- ✅ Sudah perbaiki kode? (Lihat FINAL_SUMMARY.txt)
+
+---
+
+## JIKA SEMUA CARA GAGAL:
+
+**Nuclear Option:**
+
+```cmd
+cd /d "D:\SEMESTER 5\Lost&Found\Lost&Found"
+gradlew.bat clean
+del .gradle /s /q
+del build /s /q
+gradlew.bat build
+```
+
+---
+
+**Pilih salah satu cara di atas dan mulai!**
+
+Cara 1 (Android Studio) paling aman dan recommended.
+
+Good luck! 🚀
+
